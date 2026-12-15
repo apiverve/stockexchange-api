@@ -1,6 +1,6 @@
 name: apiverve_stockexchange
 description: "Stock Exchange identifies trading venues worldwide by Market Identifier Code, name, or country. It provides official exchange names, acronyms, host cities, websites, and founding dates, while paid plans add regulatory MIC and LEI identifiers."
-version: 1.2.7
+version: 1.2.8
 homepage: https://apiverve.com/marketplace/stockexchange?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/stockexchange-api/tree/main/dart
 
